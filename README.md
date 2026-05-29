@@ -45,13 +45,8 @@ To create a local desktop application in Python that generates strong, cryptogra
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/DhrutiM39/OIBSIP.git
-   cd OIBSIP/Task1_Password_Generator
-   ```
-
-2. **Run the Project**
-   Since all dependencies are part of the Python Standard Library, no external package installation is required.
-   ```bash
+   git clone https://github.com/DhrutiM39/OIBSIP_PythonProgramming_Task1.git
+   cd OIBSIP_PythonProgramming_Task1
    python password_generator_gui.py
    ```
 
